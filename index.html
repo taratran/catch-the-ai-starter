@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChiPicks</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="logo">ChiPicks</div>
+    <p class="tagline">Your personalized Chicago weekend, picked just for you.</p>
+  </header>
+
+  <section class="form">
+    <label>Where do you live?
+      <select id="hood">
+        <option>Loop</option>
+        <option>Pilsen</option>
+        <option>Little Village</option>
+        <option>Austin</option>
+        <option>Bronzeville</option>
+        <option>Rogers Park</option>
+        <option>Logan Square</option>
+      </select>
+    </label>
+    <label>Your budget
+      <select id="budget">
+        <option value="0">Free only</option>
+        <option value="10">Up to $10</option>
+        <option value="25">Up to $25</option>
+      </select>
+    </label>
+    <fieldset>
+      <legend>What are you into?</legend>
+      <label><input type="checkbox" value="music"> Music</label>
+      <label><input type="checkbox" value="art"> Art</label>
+      <label><input type="checkbox" value="sports"> Sports</label>
+      <label><input type="checkbox" value="food"> Food</label>
+      <label><input type="checkbox" value="tech"> Tech</label>
+    </fieldset>
+    <button id="go" class="btn">Get my picks</button>
+  </section>
+
+  <main>
+    <h2 id="picks-title"></h2>
+    <div id="picks" class="list"></div>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

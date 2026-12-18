@@ -1,0 +1,17 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Helvetica Neue", Arial, sans-serif; background: #fff7ec; color: #1d1d1d; }
+.top { background: #d1495b; color: #fff; padding: 28px 48px; }
+.logo { font-size: 30px; font-weight: 800; }
+.tagline { opacity: .9; margin-top: 4px; }
+.form { padding: 24px 48px; display: flex; flex-wrap: wrap; gap: 20px; align-items: end; }
+.form label { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 14px; }
+select { padding: 8px 10px; border-radius: 8px; border: 1px solid #ccc; font-size: 15px; }
+fieldset { border: 1px solid #ddd; border-radius: 8px; padding: 8px 12px; display: flex; gap: 12px; }
+fieldset label { flex-direction: row; font-weight: 400; align-items: center; }
+legend { font-weight: 600; font-size: 14px; padding: 0 4px; }
+.btn { background: #00798c; color: #fff; border: none; font-size: 16px; font-weight: 700; padding: 12px 24px; border-radius: 24px; cursor: pointer; }
+main { padding: 0 48px 48px; }
+main h2 { margin-bottom: 14px; }
+.list { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.card { background: #fff; border-radius: 12px; padding: 18px; box-shadow: 0 2px 6px #0001; }
+.meta { color: #666; font-size: 13px; margin-top: 6px; }
